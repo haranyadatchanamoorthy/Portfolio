@@ -33,13 +33,13 @@ const Hero = () => {
           animate="visible"
         >
           <motion.h1 variants={itemVariants} className="hero-title">
-            Hi, I'm <span className="highlight">Jane Doe</span>
+            Hi, I'm <span className="highlight">Haranya D</span>
           </motion.h1>
           <motion.p variants={itemVariants} className="hero-subtitle">
-            Full Stack Developer & UI/UX Enthusiast
+            Full Stack Developer
           </motion.p>
           <motion.p variants={itemVariants} className="hero-description">
-            I create beautiful, functional web applications with modern technologies 
+            I create beautiful, functional web applications with modern technologies
             and attention to detail. Let's build something amazing together!
           </motion.p>
           <motion.div variants={itemVariants} className="hero-buttons">
@@ -50,6 +50,14 @@ const Hero = () => {
               whileTap={{ scale: 0.95 }}
             >
               View My Work
+            </motion.a>
+            <motion.a
+              href="#contact"
+              className="btn btn-outline"
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.95 }}
+            >
+            Download CV
             </motion.a>
             <motion.a
               href="#contact"
@@ -69,7 +77,7 @@ const Hero = () => {
         >
           <div className="floating-card">
             <div className="card-content">
-              <div className="code-symbol">{`</>`}</div>
+              <div className="code-symbol">{``}</div>
             </div>
           </div>
         </motion.div>

@@ -2,6 +2,22 @@ import React from 'react';
 import { motion } from 'framer-motion';
 
 const Footer = () => {
+const socialLinks = [
+    {
+      name: 'GitHub',
+      url: 'https://github.com/haranyadatchanamoorthy',
+    },
+    {
+      name: 'LinkedIn',
+      url: 'https://www.linkedin.com/in/haranya-d-01b005357/',
+    },
+   
+    {
+      name: 'LeetCode',
+      url: 'https://leetcode.com/u/haranyadatchanamoorthy/',
+    },
+  ]
+
   return (
     <motion.footer
       className="footer"
@@ -16,22 +32,25 @@ const Footer = () => {
             whileInView={{ y: 0, opacity: 1 }}
             transition={{ delay: 0.2 }}
           >
-            &copy; 2024 Jane Doe. All rights reserved.
+            Haranya Datchanamoorthy. All rights reserved.
           </motion.p>
+
           <motion.div
             className="social-links"
             initial={{ y: 20, opacity: 0 }}
             whileInView={{ y: 0, opacity: 1 }}
             transition={{ delay: 0.3 }}
           >
-            {['GitHub', 'LinkedIn', 'Twitter', 'Instagram'].map((platform) => (
+            {socialLinks.map(({ name, url }) => (
               <motion.a
-                key={platform}
-                href="#"
+                key={name}
+                href={url}
+                target="_blank"
+                rel="noopener noreferrer"
                 whileHover={{ scale: 1.2, y: -2 }}
                 whileTap={{ scale: 0.9 }}
               >
-                {platform}
+                {name}
               </motion.a>
             ))}
           </motion.div>

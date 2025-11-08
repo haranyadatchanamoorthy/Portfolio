@@ -46,27 +46,20 @@ const About = () => {
         >
           <motion.div className="about-text" variants={itemVariants}>
             <p>
-              I'm a passionate full-stack developer with 3+ years of experience 
-              creating digital solutions that make a difference. I love turning 
-              complex problems into simple, beautiful designs.
-            </p>
-            <p>
-              When I'm not coding, you can find me exploring new technologies, 
-              contributing to open-source projects, or enjoying a good cup of coffee 
-              while brainstorming my next big idea.
+             I’m a full-stack developer who enjoys building modern web applications using React and Python/Django. I love turning ideas into clean, functional interfaces while also crafting strong backend logic. I’ve worked on projects like an E-commerce platform and a real-time chat application, which strengthened my problem-solving skills. I’m always exploring new tools, improving my code, and learning better ways to build scalable applications. My goal is to create digital experiences that are fast, reliable, and genuinely useful for users.
             </p>
             <div className="about-stats">
               <div className="stat">
-                <h3>50+</h3>
+                <h3>3</h3>
                 <p>Projects Completed</p>
               </div>
               <div className="stat">
-                <h3>3+</h3>
-                <p>Years Experience</p>
+                <h3>Final Year </h3>
+                <p>Student</p>
               </div>
               <div className="stat">
-                <h3>20+</h3>
-                <p>Happy Clients</p>
+                <h3>Learning</h3>
+                <p>EveryDay</p>
               </div>
             </div>
           </motion.div>
